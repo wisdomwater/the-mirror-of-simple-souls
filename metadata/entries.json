@@ -1,0 +1,1464 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "preface": {
+      "contentId": "preface",
+      "summary": "Michael Collins describes encountering Porete while seeking a language of experienced divine love. The preface introduces a contemporary retelling that invites slow reading and surrender rather than spiritual performance.",
+      "keywords": [
+        "Preface",
+        "Marguerite Porete",
+        "love"
+      ],
+      "themes": [
+        "love",
+        "prayer",
+        "rest"
+      ],
+      "readingMinutes": 4
+    },
+    "authors-prologue": {
+      "contentId": "authors-prologue",
+      "summary": "The retold prologue offers the work in humility and recalls responses from a friar, a Cistercian monk, and a theologian. Their caution distinguishes inward understanding from curiosity or imitation of an unreceived calling.",
+      "keywords": [
+        "Author’s Prologue",
+        "Marguerite Porete",
+        "humility"
+      ],
+      "themes": [
+        "humility",
+        "uncertainty",
+        "love"
+      ],
+      "readingMinutes": 3
+    },
+    "source-epigraph": {
+      "contentId": "source-epigraph",
+      "summary": "A short historical epigraph dedicates the Mirror to God, those made free, and those who may yet receive freedom. Its original spelling is retained as a separate source reading.",
+      "keywords": [
+        "Omnibus in Christo dilectis",
+        "Marguerite Porete",
+        "freedom"
+      ],
+      "themes": [
+        "freedom",
+        "love"
+      ],
+      "readingMinutes": 1
+    },
+    "day-001": {
+      "contentId": "day-001",
+      "summary": "The image of a distant king sustains a longing already awakened by love. Remembrance offers companionship without claiming to possess the Beloved.",
+      "keywords": [
+        "The Image That Draws the Heart",
+        "Marguerite Porete",
+        "love"
+      ],
+      "themes": [
+        "love",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "day-002": {
+      "contentId": "day-002",
+      "summary": "Brief inward freedom arrives as a gift rather than mastery. Its passing need not become an accusation against the soul.",
+      "keywords": [
+        "Freedom That Comes and Goes",
+        "Marguerite Porete",
+        "grace"
+      ],
+      "themes": [
+        "grace",
+        "freedom"
+      ],
+      "readingMinutes": 2
+    },
+    "day-003": {
+      "contentId": "day-003",
+      "summary": "Charity offers a life beyond anxious spiritual effort. Love asks for openness rather than a performance that earns belonging.",
+      "keywords": [
+        "Charity Without Measure",
+        "Marguerite Porete",
+        "love"
+      ],
+      "themes": [
+        "love",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "day-004": {
+      "contentId": "day-004",
+      "summary": "The naughted soul is pictured as unburdened rather than worthless. Simple faith makes room for love without accumulation or private claim.",
+      "keywords": [
+        "The Life That Wants Nothing",
+        "Marguerite Porete",
+        "freedom"
+      ],
+      "themes": [
+        "freedom",
+        "rest"
+      ],
+      "readingMinutes": 2
+    },
+    "day-005": {
+      "contentId": "day-005",
+      "summary": "Virtue’s discipline gives way to a love it helped prepare. The retelling describes fulfillment rather than rebellion against goodness.",
+      "keywords": [
+        "When Virtue Releases Its Hold",
+        "Marguerite Porete",
+        "love"
+      ],
+      "themes": [
+        "love",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "day-006": {
+      "contentId": "day-006",
+      "summary": "Love and Reason question a freedom no longer measured by opposing circumstances. The soul releases the need to secure its own position.",
+      "keywords": [
+        "Lost in the Right High",
+        "Marguerite Porete",
+        "freedom"
+      ],
+      "themes": [
+        "freedom",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "day-007": {
+      "contentId": "day-007",
+      "summary": "Virtue remains within the soul without constant self-inspection. Love takes the lead where effort once measured progress.",
+      "keywords": [
+        "When Love Takes the Lead",
+        "Marguerite Porete",
+        "love"
+      ],
+      "themes": [
+        "love",
+        "rest"
+      ],
+      "readingMinutes": 2
+    },
+    "day-008": {
+      "contentId": "day-008",
+      "summary": "Hardship, comfort, and devotional practices cease to be objects of possession. A quieter receiving replaces the effort to control spiritual life.",
+      "keywords": [
+        "When Love Does the Work",
+        "Marguerite Porete",
+        "surrender"
+      ],
+      "themes": [
+        "surrender",
+        "rest"
+      ],
+      "readingMinutes": 2
+    },
+    "day-009": {
+      "contentId": "day-009",
+      "summary": "The soul’s nothingness is distinguished from self-contempt. Goodness is received as divine gift rather than claimed as personal substance.",
+      "keywords": [
+        "The Most Perfect Gift",
+        "Marguerite Porete",
+        "humility"
+      ],
+      "themes": [
+        "humility",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "day-010": {
+      "contentId": "day-010",
+      "summary": "Divine presence awakens wonder that exceeds explanation. Love interrupts the need to hold what the mind has begun to recognize.",
+      "keywords": [
+        "To Comprehend and Forget",
+        "Marguerite Porete",
+        "divine presence"
+      ],
+      "themes": [
+        "divine-presence",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "day-011": {
+      "contentId": "day-011",
+      "summary": "Thoughts pass without gathering into a fixed possession. Quiet faith rests in a love deeper than argument or proof.",
+      "keywords": [
+        "Alone in Love",
+        "Marguerite Porete",
+        "prayer"
+      ],
+      "themes": [
+        "prayer",
+        "rest"
+      ],
+      "readingMinutes": 2
+    },
+    "day-012": {
+      "contentId": "day-012",
+      "summary": "Accumulated teaching cannot exhaust what the soul loves. Humility receives the limits of knowledge without treating mystery as failure.",
+      "keywords": [
+        "Beyond What Can Be Taught",
+        "Marguerite Porete",
+        "humility"
+      ],
+      "themes": [
+        "humility",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "day-013": {
+      "contentId": "day-013",
+      "summary": "Loving speech about God still falls short of its subject. Silence opens where the desire to capture goodness in words loosens.",
+      "keywords": [
+        "When Words Fall Away",
+        "Marguerite Porete",
+        "uncertainty"
+      ],
+      "themes": [
+        "uncertainty",
+        "prayer"
+      ],
+      "readingMinutes": 2
+    },
+    "day-014": {
+      "contentId": "day-014",
+      "summary": "Reason struggles with a soul described as having no private will. Love reframes the apparent loss through a deeper belonging.",
+      "keywords": [
+        "The Will That Is Not Willed",
+        "Marguerite Porete",
+        "surrender"
+      ],
+      "themes": [
+        "surrender",
+        "trust"
+      ],
+      "readingMinutes": 2
+    },
+    "day-015": {
+      "contentId": "day-015",
+      "summary": "Honor, comfort, and spiritual reward no longer determine the soul’s direction. Love and Reason explore a freedom beyond preference.",
+      "keywords": [
+        "Beyond Preference",
+        "Marguerite Porete",
+        "freedom"
+      ],
+      "themes": [
+        "freedom",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "day-016": {
+      "contentId": "day-016",
+      "summary": "Adversity and prosperity are received without demanding control of their outcomes. The soul’s quietness is pictured through having all while claiming nothing.",
+      "keywords": [
+        "Having All, Having Nothing",
+        "Marguerite Porete",
+        "rest"
+      ],
+      "themes": [
+        "rest",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "day-017": {
+      "contentId": "day-017",
+      "summary": "Faith offers an image of presence beyond ordinary detection. Changed perception is distinguished from the coming or departure of divine love.",
+      "keywords": [
+        "Seeing Without Seeing",
+        "Marguerite Porete",
+        "trust"
+      ],
+      "themes": [
+        "trust",
+        "divine-presence"
+      ],
+      "readingMinutes": 2
+    },
+    "day-018": {
+      "contentId": "day-018",
+      "summary": "The soul’s willing is gathered into God rather than defended as separate. Rest begins within a life still greater than its present understanding.",
+      "keywords": [
+        "Resting Where God Rests",
+        "Marguerite Porete",
+        "surrender"
+      ],
+      "themes": [
+        "surrender",
+        "rest"
+      ],
+      "readingMinutes": 2
+    },
+    "day-019": {
+      "contentId": "day-019",
+      "summary": "Possessiveness loosens around natural needs and material conditions. Freedom is explored through a conscience no longer organized around hoarding or control.",
+      "keywords": [
+        "At Peace With What Is Taken",
+        "Marguerite Porete",
+        "freedom"
+      ],
+      "themes": [
+        "freedom",
+        "rest"
+      ],
+      "readingMinutes": 2
+    },
+    "day-020": {
+      "contentId": "day-020",
+      "summary": "The urgency to name and explain God softens into presence. Quiet becomes an expression of relationship rather than an absence of knowing.",
+      "keywords": [
+        "When Words Fall Quiet",
+        "Marguerite Porete",
+        "prayer"
+      ],
+      "themes": [
+        "prayer",
+        "divine-presence"
+      ],
+      "readingMinutes": 2
+    },
+    "day-021": {
+      "contentId": "day-021",
+      "summary": "Reason asks who can know a soul immersed in God. Love points beyond self-definition to a belonging known from within.",
+      "keywords": [
+        "Known Only from Within",
+        "Marguerite Porete",
+        "humility"
+      ],
+      "themes": [
+        "humility",
+        "divine-presence"
+      ],
+      "readingMinutes": 2
+    },
+    "day-022": {
+      "contentId": "day-022",
+      "summary": "Taking leave of virtue is interpreted as fulfillment rather than abandonment. Goodness remains present without becoming a project of self-display.",
+      "keywords": [
+        "Beyond the Practice of Virtue",
+        "Marguerite Porete",
+        "love"
+      ],
+      "themes": [
+        "love",
+        "humility"
+      ],
+      "readingMinutes": 2
+    },
+    "day-023": {
+      "contentId": "day-023",
+      "summary": "A bird carried toward the sun pictures a freedom beyond effort. The soul receives nourishment from what it cannot possess.",
+      "keywords": [
+        "Leaning into Freedom",
+        "Marguerite Porete",
+        "grace"
+      ],
+      "themes": [
+        "grace",
+        "freedom"
+      ],
+      "readingMinutes": 2
+    },
+    "day-024": {
+      "contentId": "day-024",
+      "summary": "Love and Reason explore a paradox of receiving and inexhaustibility. The soul is opened toward a goodness beyond every draught already tasted.",
+      "keywords": [
+        "Drunk on What Cannot Be Drunk",
+        "Marguerite Porete",
+        "uncertainty"
+      ],
+      "themes": [
+        "uncertainty",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "day-025": {
+      "contentId": "day-025",
+      "summary": "The image of fire questions joy as an experience to be claimed. Quiet union loosens reaction, grasping, and the need for spiritual sensation.",
+      "keywords": [
+        "When Fire No Longer Feels Like Fire",
+        "Marguerite Porete",
+        "rest"
+      ],
+      "themes": [
+        "rest",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "day-026": {
+      "contentId": "day-026",
+      "summary": "Pure love releases the search for reward. The joining of wills grows where the soul stops circling its own advantage.",
+      "keywords": [
+        "One Will, One Love",
+        "Marguerite Porete",
+        "love"
+      ],
+      "themes": [
+        "love",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "day-027": {
+      "contentId": "day-027",
+      "summary": "Divine nearness is discovered without a journey of acquisition. The meditation pictures action arising from inward freedom rather than gain or loss.",
+      "keywords": [
+        "Finding God Without Going Anywhere",
+        "Marguerite Porete",
+        "divine presence"
+      ],
+      "themes": [
+        "divine-presence",
+        "freedom"
+      ],
+      "readingMinutes": 2
+    },
+    "day-028": {
+      "contentId": "day-028",
+      "summary": "The soul voices longing that no lesser gift can answer. Honest desire turns toward the Beloved rather than substitutes for communion.",
+      "keywords": [
+        "Sufficed Only by the Beloved",
+        "Marguerite Porete",
+        "love"
+      ],
+      "themes": [
+        "love",
+        "prayer"
+      ],
+      "readingMinutes": 2
+    },
+    "day-029": {
+      "contentId": "day-029",
+      "summary": "The Beloved’s fullness quiets the ache of what the soul cannot hold. Contentment receives a goodness beyond personal knowledge.",
+      "keywords": [
+        "Content with What Cannot Be Known",
+        "Marguerite Porete",
+        "rest"
+      ],
+      "themes": [
+        "rest",
+        "trust"
+      ],
+      "readingMinutes": 2
+    },
+    "day-030": {
+      "contentId": "day-030",
+      "summary": "Peace is no longer sought from competing sources of fulfillment. Love gathers the soul beyond its demand to secure joy for itself.",
+      "keywords": [
+        "Refusing Every Lesser Gift",
+        "Marguerite Porete",
+        "love"
+      ],
+      "themes": [
+        "love",
+        "rest"
+      ],
+      "readingMinutes": 2
+    },
+    "day-031": {
+      "contentId": "day-031",
+      "summary": "An overwhelming knowing cannot be carried as a bodily possession. Astonishment makes room for humility rather than spiritual importance.",
+      "keywords": [
+        "Knowing Nothing, Doing Nothing",
+        "Marguerite Porete",
+        "humility"
+      ],
+      "themes": [
+        "humility",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "day-032": {
+      "contentId": "day-032",
+      "summary": "The soul considers a love without beginning or end. The meditation turns the desire to hold God toward being held already.",
+      "keywords": [
+        "Loved Without Beginning",
+        "Marguerite Porete",
+        "love"
+      ],
+      "themes": [
+        "love",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "day-033": {
+      "contentId": "day-033",
+      "summary": "Willing grows simpler as resistance loosens. Peace emerges through mutual belonging rather than continued argument with the past.",
+      "keywords": [
+        "Peace Without Grudging",
+        "Marguerite Porete",
+        "rest"
+      ],
+      "themes": [
+        "rest",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "day-034": {
+      "contentId": "day-034",
+      "summary": "Reason recognizes a movement it cannot manage. Love becomes the measure of what the soul owes and how it lives.",
+      "keywords": [
+        "Owing Nothing but Love",
+        "Marguerite Porete",
+        "love"
+      ],
+      "themes": [
+        "love",
+        "humility"
+      ],
+      "readingMinutes": 2
+    },
+    "day-035": {
+      "contentId": "day-035",
+      "summary": "The soul releases self-measurement by gain, loss, sin, or virtue. Goodness is trusted in God rather than secured as an independent achievement.",
+      "keywords": [
+        "Knowing Nothing, Having All",
+        "Marguerite Porete",
+        "humility"
+      ],
+      "themes": [
+        "humility",
+        "trust"
+      ],
+      "readingMinutes": 2
+    },
+    "day-036": {
+      "contentId": "day-036",
+      "summary": "Giving all opens an image of receiving all. Shared surrender makes room for a divine dwelling without the claim of self-elevation.",
+      "keywords": [
+        "Given All, Receiving All",
+        "Marguerite Porete",
+        "surrender"
+      ],
+      "themes": [
+        "surrender",
+        "divine-presence"
+      ],
+      "readingMinutes": 2
+    },
+    "day-037": {
+      "contentId": "day-037",
+      "summary": "The effort to gain virtue is contrasted with rest in love. A holy labor gives way to a peace no longer driven by private will.",
+      "keywords": [
+        "Dead in Love, Alive in Peace",
+        "Marguerite Porete",
+        "rest"
+      ],
+      "themes": [
+        "rest",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "day-038": {
+      "contentId": "day-038",
+      "summary": "Even the greatest insight is set beside an inexhaustible generosity. The meditation finds rest in trusting more than can be understood.",
+      "keywords": [
+        "Believing the More, Resting in Naught",
+        "Marguerite Porete",
+        "humility"
+      ],
+      "themes": [
+        "humility",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "day-039": {
+      "contentId": "day-039",
+      "summary": "Peace is pictured as a seat that need not be defended. Charity and conscience no longer depend on arranging every circumstance.",
+      "keywords": [
+        "Sitting in the Seat of Peace",
+        "Marguerite Porete",
+        "rest"
+      ],
+      "themes": [
+        "rest",
+        "freedom"
+      ],
+      "readingMinutes": 2
+    },
+    "day-040": {
+      "contentId": "day-040",
+      "summary": "Wax receiving a seal pictures union without coercion or bargaining. The soul bears a likeness through receptive love rather than manufacture.",
+      "keywords": [
+        "The Imprint of Love",
+        "Marguerite Porete",
+        "surrender"
+      ],
+      "themes": [
+        "surrender",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "day-041": {
+      "contentId": "day-041",
+      "summary": "Waves of divine love surround the soul beyond its effort. The image of being clothed places receiving before achievement.",
+      "keywords": [
+        "Clothed in the More",
+        "Marguerite Porete",
+        "grace"
+      ],
+      "themes": [
+        "grace",
+        "divine-presence"
+      ],
+      "readingMinutes": 2
+    },
+    "day-042": {
+      "contentId": "day-042",
+      "summary": "Reason cannot force entry through the opened door of love. Spiritual language reaches a limit where grasping must yield.",
+      "keywords": [
+        "Dead of All Deaths",
+        "Marguerite Porete",
+        "humility"
+      ],
+      "themes": [
+        "humility",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "day-043": {
+      "contentId": "day-043",
+      "summary": "The soul questions devotion that cannot imagine a life beyond its own warmth. Love opens a horizon larger than the satisfaction of practice.",
+      "keywords": [
+        "Beyond the Counsel of Virtue",
+        "Marguerite Porete",
+        "spiritual growth"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "day-044": {
+      "contentId": "day-044",
+      "summary": "Different forms of spiritual labor are distinguished through a sensed greater possibility. Quiet longing moves beyond the certainty that present effort is final.",
+      "keywords": [
+        "The Quiet Beyond Asking",
+        "Marguerite Porete",
+        "uncertainty"
+      ],
+      "themes": [
+        "uncertainty",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "day-045": {
+      "contentId": "day-045",
+      "summary": "A sudden opening and closing of light belongs to the Beloved. The gift cannot be summoned, prolonged, or claimed as an accomplishment.",
+      "keywords": [
+        "The Far Night’s Gift",
+        "Marguerite Porete",
+        "grace"
+      ],
+      "themes": [
+        "grace",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "day-046": {
+      "contentId": "day-046",
+      "summary": "The retelling turns toward the earlier work of letting go. Necessary beginnings are honored without confusing them with completed freedom.",
+      "keywords": [
+        "The First Dying",
+        "Marguerite Porete",
+        "spiritual growth"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "humility"
+      ],
+      "readingMinutes": 2
+    },
+    "day-047": {
+      "contentId": "day-047",
+      "summary": "The stages of love are approached through charity that loosens service’s burden. A passing gleam opens toward what cannot be measured.",
+      "keywords": [
+        "A Gleam Without Measure",
+        "Marguerite Porete",
+        "love"
+      ],
+      "themes": [
+        "love",
+        "freedom"
+      ],
+      "readingMinutes": 2
+    },
+    "day-048": {
+      "contentId": "day-048",
+      "summary": "A careful life of obedience is acknowledged as good. The meditation then asks how its guarded effort differs from a freer reception of love.",
+      "keywords": [
+        "The Fire Without Smoke",
+        "Marguerite Porete",
+        "spiritual growth"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "day-049": {
+      "contentId": "day-049",
+      "summary": "The mountain pictures a rest above praise, shame, and fear. Open gates express a belonging no longer defended by reputation.",
+      "keywords": [
+        "The Mountain Above the Wind",
+        "Marguerite Porete",
+        "rest"
+      ],
+      "themes": [
+        "rest",
+        "freedom"
+      ],
+      "readingMinutes": 2
+    },
+    "day-050": {
+      "contentId": "day-050",
+      "summary": "The secret court offers a Trinitarian image of receiving divine bounty. Rest is contrasted with the labor to earn, study, or secure sustenance.",
+      "keywords": [
+        "The Secret Court of Love",
+        "Marguerite Porete",
+        "divine presence"
+      ],
+      "themes": [
+        "divine-presence",
+        "rest"
+      ],
+      "readingMinutes": 2
+    },
+    "day-051": {
+      "contentId": "day-051",
+      "summary": "Prayer moves beyond clever argument and pride in understanding. The deepest invitation is approached through a listening that need not speak.",
+      "keywords": [
+        "The Prayer That Is Not Spoken",
+        "Marguerite Porete",
+        "prayer"
+      ],
+      "themes": [
+        "prayer",
+        "humility"
+      ],
+      "readingMinutes": 2
+    },
+    "day-052": {
+      "contentId": "day-052",
+      "summary": "Love is received before external proof can be assembled. The soul turns toward a truth whose presence does not depend on winning an argument.",
+      "keywords": [
+        "Love Needs No Witness",
+        "Marguerite Porete",
+        "trust"
+      ],
+      "themes": [
+        "trust",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "day-053": {
+      "contentId": "day-053",
+      "summary": "A divine garden pictures the soul being carried beyond self-enclosure. Peace becomes a place received rather than an achievement to protect.",
+      "keywords": [
+        "Drawn Beyond the Self",
+        "Marguerite Porete",
+        "rest"
+      ],
+      "themes": [
+        "rest",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "day-054": {
+      "contentId": "day-054",
+      "summary": "The meditation questions names built around effort and spiritual identity. Love draws the soul beyond the need to define its own importance.",
+      "keywords": [
+        "The Name Beyond the Name",
+        "Marguerite Porete",
+        "humility"
+      ],
+      "themes": [
+        "humility",
+        "freedom"
+      ],
+      "readingMinutes": 2
+    },
+    "day-055": {
+      "contentId": "day-055",
+      "summary": "The image of two sisters contrasts crowded care with quiet presence. A quieter mountain invites release of the inward burden of constant activity.",
+      "keywords": [
+        "The Quiet Mountain",
+        "Marguerite Porete",
+        "rest"
+      ],
+      "themes": [
+        "rest",
+        "prayer"
+      ],
+      "readingMinutes": 2
+    },
+    "day-056": {
+      "contentId": "day-056",
+      "summary": "Mary Magdalen, Peter, and John become images of lives not owned by shame or glory. Love releases the need to defend or display the past.",
+      "keywords": [
+        "Without Shame or Glory",
+        "Marguerite Porete",
+        "freedom"
+      ],
+      "themes": [
+        "freedom",
+        "humility"
+      ],
+      "readingMinutes": 2
+    },
+    "day-057": {
+      "contentId": "day-057",
+      "summary": "Love remembers invitations refused through inward resistance. Freedom is pictured as nearer than the soul’s familiar sense of burden.",
+      "keywords": [
+        "The Freedom That Was Near",
+        "Marguerite Porete",
+        "grace"
+      ],
+      "themes": [
+        "grace",
+        "attention"
+      ],
+      "readingMinutes": 2
+    },
+    "day-058": {
+      "contentId": "day-058",
+      "summary": "Light reveals what has been hidden without making shame its purpose. The inward sun invites an honest openness to love.",
+      "keywords": [
+        "The Sun Within",
+        "Marguerite Porete",
+        "attention"
+      ],
+      "themes": [
+        "attention",
+        "compassion"
+      ],
+      "readingMinutes": 2
+    },
+    "day-059": {
+      "contentId": "day-059",
+      "summary": "Love and kindness remain available as inward movement grows still. The soul receives union without mistaking quietness for the loss of care.",
+      "keywords": [
+        "Melted in the One",
+        "Marguerite Porete",
+        "rest"
+      ],
+      "themes": [
+        "rest",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "day-060": {
+      "contentId": "day-060",
+      "summary": "A homeland across the sea cannot be reached by strength alone. Gentle light invites trust in a crossing received rather than conquered.",
+      "keywords": [
+        "The Sea That Carries You Home",
+        "Marguerite Porete",
+        "trust"
+      ],
+      "themes": [
+        "trust",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "day-061": {
+      "contentId": "day-061",
+      "summary": "The limits of knowing self, neighbor, and God become a peaceful discovery. Loosening the claim to comprehension opens a less burdened life.",
+      "keywords": [
+        "The Freedom of the Unburdened Soul",
+        "Marguerite Porete",
+        "humility"
+      ],
+      "themes": [
+        "humility",
+        "freedom"
+      ],
+      "readingMinutes": 2
+    },
+    "day-062": {
+      "contentId": "day-062",
+      "summary": "A river losing its name pictures the quiet joining of wills. Love replaces the need to calculate every claim through a separate self.",
+      "keywords": [
+        "Where the River Loses Its Name",
+        "Marguerite Porete",
+        "surrender"
+      ],
+      "themes": [
+        "surrender",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "day-063": {
+      "contentId": "day-063",
+      "summary": "The path is distinguished from detached explanation. Freedom asks for a participation that argument alone cannot supply.",
+      "keywords": [
+        "Beyond the Counsel of Reason",
+        "Marguerite Porete",
+        "humility"
+      ],
+      "themes": [
+        "humility",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "day-064": {
+      "contentId": "day-064",
+      "summary": "Charity offers steadiness through prosperity and hardship. The gift is discovered from a quiet center rather than acquired through restless seeking.",
+      "keywords": [
+        "The Gift That Needs No Seeking",
+        "Marguerite Porete",
+        "rest"
+      ],
+      "themes": [
+        "rest",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "day-065": {
+      "contentId": "day-065",
+      "summary": "Bold images of daughter, spouse, and lady unsettle Reason. Love challenges a spiritual identity limited to bargaining service.",
+      "keywords": [
+        "When Reason Falls Silent",
+        "Marguerite Porete",
+        "love"
+      ],
+      "themes": [
+        "love",
+        "freedom"
+      ],
+      "readingMinutes": 2
+    },
+    "day-066": {
+      "contentId": "day-066",
+      "summary": "Desire for gain and fear of loss soften in a freedom received. The will finds rest beyond its old anxious transactions.",
+      "keywords": [
+        "Where the Will Comes to Rest",
+        "Marguerite Porete",
+        "rest"
+      ],
+      "themes": [
+        "rest",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "day-067": {
+      "contentId": "day-067",
+      "summary": "Discipline first teaches resistance to harmful impulses. A later peace is explored as a life less divided against itself.",
+      "keywords": [
+        "The Peace Beyond Contradiction",
+        "Marguerite Porete",
+        "spiritual growth"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "rest"
+      ],
+      "readingMinutes": 2
+    },
+    "day-068": {
+      "contentId": "day-068",
+      "summary": "The soul rests beneath a divine gaze without defending its separation. Union is approached as a quiet belonging rather than a possession.",
+      "keywords": [
+        "The Place Where Only Love Remains",
+        "Marguerite Porete",
+        "divine presence"
+      ],
+      "themes": [
+        "divine-presence",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "day-069": {
+      "contentId": "day-069",
+      "summary": "Seeking and being taken by love are distinguished. Silence receives what sincere longing could not secure by effort alone.",
+      "keywords": [
+        "The Silence Where Love Lives",
+        "Marguerite Porete",
+        "prayer"
+      ],
+      "themes": [
+        "prayer",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "day-070": {
+      "contentId": "day-070",
+      "summary": "Knowledge and adoration cease to be private achievements. The meditation pictures a fulfillment that claims nothing for itself.",
+      "keywords": [
+        "Where Nothing Is Claimed",
+        "Marguerite Porete",
+        "humility"
+      ],
+      "themes": [
+        "humility",
+        "rest"
+      ],
+      "readingMinutes": 2
+    },
+    "day-071": {
+      "contentId": "day-071",
+      "summary": "Paradise is described through divine nearness rather than distance. The soul rests in a belonging that does not require another country.",
+      "keywords": [
+        "Paradise Without Distance",
+        "Marguerite Porete",
+        "divine presence"
+      ],
+      "themes": [
+        "divine-presence",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "day-072": {
+      "contentId": "day-072",
+      "summary": "The authorial voice admits the impossibility of containing mystery in a book. Humility lets thought rest without dismissing the invitation of love.",
+      "keywords": [
+        "Resting Beyond Thought",
+        "Marguerite Porete",
+        "humility"
+      ],
+      "themes": [
+        "humility",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "day-073": {
+      "contentId": "day-073",
+      "summary": "Nobility is pictured as belonging rather than blood, status, or achievement. The soul receives a lineage beyond self-importance.",
+      "keywords": [
+        "The Lineage of Nothing",
+        "Marguerite Porete",
+        "humility"
+      ],
+      "themes": [
+        "humility",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "day-074": {
+      "contentId": "day-074",
+      "summary": "The book opened by love discloses a presence already given. Seeking quiets where the Beloved is not treated as withheld.",
+      "keywords": [
+        "The Book Love Opens",
+        "Marguerite Porete",
+        "divine presence"
+      ],
+      "themes": [
+        "divine-presence",
+        "rest"
+      ],
+      "readingMinutes": 2
+    },
+    "day-075": {
+      "contentId": "day-075",
+      "summary": "Embodied frailty does not erase the gift of willing. The meditation distinguishes difficult conditions from the freedom to turn toward God.",
+      "keywords": [
+        "The Freedom of the Will",
+        "Marguerite Porete",
+        "freedom"
+      ],
+      "themes": [
+        "freedom",
+        "trust"
+      ],
+      "readingMinutes": 2
+    },
+    "day-076": {
+      "contentId": "day-076",
+      "summary": "Free will first appears a small gift, then an opening to give and receive all. Surrender returns what love has entrusted.",
+      "keywords": [
+        "The Gift That Gives All",
+        "Marguerite Porete",
+        "freedom"
+      ],
+      "themes": [
+        "freedom",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "day-077": {
+      "contentId": "day-077",
+      "summary": "Questions rise through an inward drawing rather than isolated cleverness. Love invites the soul to receive a mystery it cannot formulate alone.",
+      "keywords": [
+        "The Questions Love Asks",
+        "Marguerite Porete",
+        "prayer"
+      ],
+      "themes": [
+        "prayer",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "day-078": {
+      "contentId": "day-078",
+      "summary": "The soul’s inability to settle its own debt becomes an opening to mercy. Emptiness falls into a generosity already present.",
+      "keywords": [
+        "When Nothing Remains",
+        "Marguerite Porete",
+        "mercy"
+      ],
+      "themes": [
+        "mercy",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "day-079": {
+      "contentId": "day-079",
+      "summary": "Christ’s consent to the Father becomes a mirror for the soul. Peace grows through a willing no longer organized around a private claim.",
+      "keywords": [
+        "The Peace of No Will",
+        "Marguerite Porete",
+        "surrender"
+      ],
+      "themes": [
+        "surrender",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "day-080": {
+      "contentId": "day-080",
+      "summary": "Even beautiful good works can conceal an inward war. Peace is pictured as oil poured where the will loosens its insistence on leading.",
+      "keywords": [
+        "The Oil of Peace",
+        "Marguerite Porete",
+        "rest"
+      ],
+      "themes": [
+        "rest",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "day-081": {
+      "contentId": "day-081",
+      "summary": "Imitation of Christ prepares a life that can be carried by love. The meditation moves from careful resemblance toward receptive belonging.",
+      "keywords": [
+        "Without Yourself, Within Love",
+        "Marguerite Porete",
+        "love"
+      ],
+      "themes": [
+        "love",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "day-082": {
+      "contentId": "day-082",
+      "summary": "Joy exceeds the boundaries of Reason’s explanation. Divine giving quiets the contest between a separate willing and a received life.",
+      "keywords": [
+        "Joy Beyond Reason",
+        "Marguerite Porete",
+        "gratitude"
+      ],
+      "themes": [
+        "gratitude",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "day-083": {
+      "contentId": "day-083",
+      "summary": "Spiritual poverty is named without self-condemnation. The soul’s lack becomes a doorway into a goodness it cannot provide for itself.",
+      "keywords": [
+        "Where Poverty Meets Fullness",
+        "Marguerite Porete",
+        "humility"
+      ],
+      "themes": [
+        "humility",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "day-084": {
+      "contentId": "day-084",
+      "summary": "Stages of love unfold from a trembling beginning. The valley and mountain frame growth without making any stage a private possession.",
+      "keywords": [
+        "From Valley to Mountain",
+        "Marguerite Porete",
+        "spiritual growth"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "trust"
+      ],
+      "readingMinutes": 2
+    },
+    "day-085": {
+      "contentId": "day-085",
+      "summary": "Devotional sweetness first draws the will toward generous works. Love then asks for the will beneath the offering, not only its chosen gifts.",
+      "keywords": [
+        "The Sweetness and the Surrender",
+        "Marguerite Porete",
+        "love"
+      ],
+      "themes": [
+        "love",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "day-086": {
+      "contentId": "day-086",
+      "summary": "Delight can feel like a summit while the will still clings. Returning the will itself deepens a surrender beyond pleasant experience.",
+      "keywords": [
+        "The Will Returned",
+        "Marguerite Porete",
+        "surrender"
+      ],
+      "themes": [
+        "surrender",
+        "humility"
+      ],
+      "readingMinutes": 2
+    },
+    "day-087": {
+      "contentId": "day-087",
+      "summary": "Meekness opens where sweetness and self-importance grow quiet. The soul receives the depth of its dependence without treating it as accusation.",
+      "keywords": [
+        "The Deepness of Meekness",
+        "Marguerite Porete",
+        "humility"
+      ],
+      "themes": [
+        "humility",
+        "trust"
+      ],
+      "readingMinutes": 2
+    },
+    "day-088": {
+      "contentId": "day-088",
+      "summary": "The highest words become small before a directly received light. The book itself yields to a mystery it cannot replace.",
+      "keywords": [
+        "The Book Grows Small",
+        "Marguerite Porete",
+        "uncertainty"
+      ],
+      "themes": [
+        "uncertainty",
+        "humility"
+      ],
+      "readingMinutes": 2
+    },
+    "day-089": {
+      "contentId": "day-089",
+      "summary": "The retelling approaches freedom beyond moral bookkeeping as life within love. Its royal images describe surrendered desire rather than personal superiority.",
+      "keywords": [
+        "Above the Law, Within Love",
+        "Marguerite Porete",
+        "love"
+      ],
+      "themes": [
+        "love",
+        "freedom"
+      ],
+      "readingMinutes": 2
+    },
+    "day-090": {
+      "contentId": "day-090",
+      "summary": "The school of love loosens the habit of earning goodness. Thinking and self-measurement give way to nourishment received.",
+      "keywords": [
+        "The School of Love",
+        "Marguerite Porete",
+        "grace"
+      ],
+      "themes": [
+        "grace",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "day-091": {
+      "contentId": "day-091",
+      "summary": "Mary’s received fullness offers an image of love preceding achievement. Her presence at the Cross carries abundance into steadfast care.",
+      "keywords": [
+        "Where Love Overflows",
+        "Marguerite Porete",
+        "grace"
+      ],
+      "themes": [
+        "grace",
+        "compassion"
+      ],
+      "readingMinutes": 2
+    },
+    "day-092": {
+      "contentId": "day-092",
+      "summary": "Christ’s chosen vulnerability reveals a generosity beyond calculation. The soul’s answer moves toward one will rather than separate possession.",
+      "keywords": [
+        "Only One Will",
+        "Marguerite Porete",
+        "love"
+      ],
+      "themes": [
+        "love",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "day-093": {
+      "contentId": "day-093",
+      "summary": "Human frailty and divine abundance are held together. The contrast becomes an opening to a knowing less centered on personal adequacy.",
+      "keywords": [
+        "Between Your Nothing and His All",
+        "Marguerite Porete",
+        "humility"
+      ],
+      "themes": [
+        "humility",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "day-094": {
+      "contentId": "day-094",
+      "summary": "Love releases even the wish for goodness or heaven as independent possessions. The Beloved’s will matters more than a reward detached from relationship.",
+      "keywords": [
+        "Love for Love Alone",
+        "Marguerite Porete",
+        "love"
+      ],
+      "themes": [
+        "love",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "day-095": {
+      "contentId": "day-095",
+      "summary": "Unsettling questions expose the wish to keep love centered on oneself. The martyrdom of will is presented as relinquishing spiritual control.",
+      "keywords": [
+        "The Martyrdom of Will",
+        "Marguerite Porete",
+        "surrender"
+      ],
+      "themes": [
+        "surrender",
+        "humility"
+      ],
+      "readingMinutes": 2
+    },
+    "day-096": {
+      "contentId": "day-096",
+      "summary": "Divine generosity refuses the soul no participation in its fullness. Receiving loosens the demand to lead or possess the gift.",
+      "keywords": [
+        "When the Will Falls Silent",
+        "Marguerite Porete",
+        "grace"
+      ],
+      "themes": [
+        "grace",
+        "surrender"
+      ],
+      "readingMinutes": 2
+    },
+    "day-097": {
+      "contentId": "day-097",
+      "summary": "Letting go of spiritual identity opens a quieter freedom. The soul’s nothingness is interpreted through belonging rather than destruction.",
+      "keywords": [
+        "The Freedom Beyond Effort",
+        "Marguerite Porete",
+        "freedom"
+      ],
+      "themes": [
+        "freedom",
+        "rest"
+      ],
+      "readingMinutes": 2
+    },
+    "day-098": {
+      "contentId": "day-098",
+      "summary": "Divine bounty exceeds the value of accumulated works. Yielding opens recognition of a life already held within love.",
+      "keywords": [
+        "Where Love Joins You",
+        "Marguerite Porete",
+        "grace"
+      ],
+      "themes": [
+        "grace",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "day-099": {
+      "contentId": "day-099",
+      "summary": "A tender gaze gathers two wills without anxious self-justification. The meditation approaches union through an already offered belonging.",
+      "keywords": [
+        "One Will",
+        "Marguerite Porete",
+        "love"
+      ],
+      "themes": [
+        "love",
+        "divine-presence"
+      ],
+      "readingMinutes": 2
+    },
+    "day-100": {
+      "contentId": "day-100",
+      "summary": "The final reflection pictures shared fire without erasing God or the soul. Rest arrives as anxious self-measurement gives way to love continuing its work.",
+      "keywords": [
+        "Where Love Remains",
+        "Marguerite Porete",
+        "rest"
+      ],
+      "themes": [
+        "rest",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "epilogue": {
+      "contentId": "epilogue",
+      "summary": "The closing reflection interprets mystical nothingness as release of anxious self-will rather than disappearance or indifference. Surrender opens toward goodness lived freely within a love already near.",
+      "keywords": [
+        "Epilogue",
+        "Marguerite Porete",
+        "surrender"
+      ],
+      "themes": [
+        "surrender",
+        "rest",
+        "love"
+      ],
+      "readingMinutes": 2
+    }
+  }
+}

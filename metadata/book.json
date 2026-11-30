@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "the-mirror-of-simple-souls",
+  "workType": "adaptation",
+  "title": "The Mirror of Simple Souls",
+  "subtitle": "A Retelling of Marguerite Porete",
+  "author": "Michael Collins",
+  "sourceAuthors": [
+    "Marguerite Porete"
+  ],
+  "sourceWorks": [
+    {
+      "title": "The Mirror of Simple Souls",
+      "authors": [
+        "Marguerite Porete"
+      ],
+      "edition": "English translation credited to M. N.; edited from the manuscripts by Clare Kirchberger. The Orchard Books, XV. New York: Benziger Brothers, 1927.",
+      "provenance": "Maintainer-supplied source: https://archive.org/details/mirrorofsimpleso00unse/page/n9/mode/2up. Direct scan PDF: https://archive.org/download/mirrorofsimpleso00unse/mirrorofsimpleso00unse.pdf. Internet Archive metadata and the scanned title-page OCR identify the 1927 Benziger edition. The title page describes the historical author as an unknown French mystic, credits the English translation to M. N., and credits Clare Kirchberger as editor from the manuscripts. The modern adaptation identifies the original author as Marguerite Porete; neither M. N. nor Kirchberger is substituted for her in sourceAuthors. The medieval translator’s initials are retained without an invented expansion. Michael Collins offers a contemporary contemplative retelling with modern daily divisions, aphorisms, and breath prayers, not a critical translation or a collection of verbatim historical quotations. The modern first-person Author’s Prologue is a retold source section, distinguished from Collins’s own Preface. The short historical epigraph in chapters/000.md is retained before Day 1. Source access does not establish publication or full-text web eligibility for the modern adaptation."
+    }
+  ],
+  "summary": "One hundred contemplative readings explore surrender, freedom from spiritual striving, and rest in divine love through Marguerite Porete’s Mirror. Modern meditations and breath prayers invite a gentler relationship with will, virtue, mystery, and belonging.",
+  "description": "Michael Collins retells Marguerite Porete’s Mirror of Simple Souls through one hundred short daily meditations, each with an opening aphorism and an in/out breath prayer. Love, Reason, and the Soul give voice to a journey from disciplined effort and anxious self-measurement toward surrender, humility, and a love received without bargaining. Images of a distant king, fire, wax, mountain, sea, and the meeting of wills open reflections on mystical union and the limits of explanation. The retelling presents the soul’s nothingness as release of possessive self-will, not self-contempt, and understands the fulfillment of virtue as love lived freely. A personal preface, retold author’s prologue, historical source epigraph, and epilogue frame the daily sequence. This is a contemporary devotional interpretation rather than a scholarly translation or a definitive account of the medieval work.",
+  "keywords": [
+    "Marguerite Porete",
+    "Mirror of Simple Souls",
+    "divine love",
+    "surrender of the will",
+    "contemplative prayer",
+    "breath prayer",
+    "freedom from striving"
+  ],
+  "themes": [
+    "love",
+    "surrender",
+    "freedom",
+    "rest",
+    "humility",
+    "prayer",
+    "divine-presence"
+  ],
+  "traditions": [
+    "Christian mysticism",
+    "Christian contemplation"
+  ],
+  "language": "en",
+  "cover": {
+    "front": "artwork/cover.png"
+  },
+  "publication": {
+    "status": "unverified",
+    "edition": null,
+    "publishedAt": null,
+    "freeWebEligibleAt": null,
+    "rightsStatus": "unresolved",
+    "metadataReview": "pending"
+  },
+  "links": {
+    "github": "https://github.com/wisdomwater/the-mirror-of-simple-souls",
+    "amazon": "https://www.amazon.com/dp/B0GVDSPXQH"
+  },
+  "formats": [
+    "pdf",
+    "paperback",
+    "epub",
+    "docx",
+    "md"
+  ]
+}
